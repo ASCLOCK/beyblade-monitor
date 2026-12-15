@@ -2,7 +2,7 @@
   "shops": {
     "lastchancetoy": {
       "15558663045372": {
-        "orderable": true,
+        "orderable": false,
         "title": "訂貨碼:81714 <訂價$80> #(OnlineStore限定預訂)(免手續費)(1月份)CX-17(隨機1pcs)隨機Booster Vol.10(再販)=BeybladeX 陀螺"
       },
       "15558582436092": {
@@ -297,10 +297,6 @@
       }
     },
     "toysrus": {
-      "10144021": {
-        "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-19 入門組合 獵彈獅鷲 H (預計2027年1月發貨)"
-      },
       "10149047": {
         "orderable": false,
         "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X Booster CX-18 June Select Random Booster (預計2027年1月發貨)"
@@ -345,14 +341,6 @@
         "orderable": false,
         "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-02 入門套裝 巫師弧光 R4-55LO (預計2027年1月發貨)"
       },
-      "10166261": {
-        "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X CX-19 隨機陀螺 鱷魚戰紋 (預計2027年1月發貨)"
-      },
-      "10122916": {
-        "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-18 隨機強化組Vol.8 - 盲盒 (單件裝) (預計2027年1月發貨)"
-      },
       "10078300": {
         "orderable": false,
         "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-05 隨機陀螺 第6彈 - 盲盒 (單件裝) (預計2027年1月發貨)"
@@ -368,6 +356,10 @@
       "10142789": {
         "orderable": false,
         "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-11 衝擊龍神 9-60LR (預計2027年1月發貨)"
+      },
+      "10144021": {
+        "orderable": false,
+        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-19 入門組合 獵彈獅鷲 H (預計2027年1月發貨)"
       },
       "10016234": {
         "orderable": false,
@@ -401,13 +393,17 @@
         "orderable": false,
         "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X BX-34 鈷藍青龍2-60C (預計2027年1月發貨)"
       },
+      "10166261": {
+        "orderable": false,
+        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X CX-19 隨機陀螺 鱷魚戰紋 (預計2027年1月發貨)"
+      },
+      "10122916": {
+        "orderable": false,
+        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-18 隨機強化組Vol.8 - 盲盒 (單件裝) (預計2027年1月發貨)"
+      },
       "791108158": {
         "orderable": true,
         "title": "(網店預購) Beyblade爆旋陀螺X UX-22 滅絕魔神WW(預計2027年1月發貨)"
-      },
-      "791108157": {
-        "orderable": false,
-        "title": "(網店預購) Beyblade爆旋陀螺X BX-55 隨機陀螺 VOL.12 (預計2027年1月)"
       },
       "10173909": {
         "orderable": false,
@@ -416,6 +412,10 @@
       "10173908": {
         "orderable": false,
         "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X CX-20 改造套裝C (預計2027年1月發貨)"
+      },
+      "791108157": {
+        "orderable": false,
+        "title": "(網店預購) Beyblade爆旋陀螺X BX-55 隨機陀螺 VOL.12 (預計2027年1月)"
       },
       "10140039": {
         "orderable": null,
