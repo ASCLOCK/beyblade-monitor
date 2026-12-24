@@ -297,10 +297,6 @@
       }
     },
     "toysrus": {
-      "10122916": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-18 隨機強化組Vol.8 - 盲盒 (單件裝) (預計2027年1月發貨)"
-      },
       "10103902": {
         "orderable": true,
         "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-15 烈鯊鱗甲3陀螺套裝 (預計2027年1月發貨)"
@@ -384,6 +380,10 @@
       "10078295": {
         "orderable": true,
         "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X CX-01 翔龍勇者 S6-60V (預計2027年1月發貨)"
+      },
+      "10122916": {
+        "orderable": true,
+        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-18 隨機強化組Vol.8 - 盲盒 (單件裝) (預計2027年1月發貨)"
       },
       "10078300": {
         "orderable": false,
