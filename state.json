@@ -1,26 +1,6 @@
 {
   "shops": {
     "lastchancetoy": {
-      "15586752987388": {
-        "orderable": true,
-        "title": "訂貨碼:81760 <訂價$109> #Onlinestore限定預訂(免手續費)UX-01 翔龍破壞劍1-60A(再販)=BeybladeX 陀螺"
-      },
-      "15586751185148": {
-        "orderable": true,
-        "title": "訂貨碼:81759 <訂價$229> #Onlinestore限定預訂(免手續費)CX-11 Deckset Em(再販)=BeybladeX 陀螺"
-      },
-      "15586748858620": {
-        "orderable": true,
-        "title": "訂貨碼:81758 <訂價$129> #Onlinestore限定預訂(免手續費)CX-07 Pegasus Blast ATr(再販)=BeybladeX 陀螺"
-      },
-      "15586746368252": {
-        "orderable": true,
-        "title": "訂貨碼:81757 <訂價$119> #Onlinestore限定預訂(免手續費)BX-34 Cobalt Dragon 2-60C (LR)再販=BeybladeX 陀螺"
-      },
-      "15586742599932": {
-        "orderable": false,
-        "title": "訂貨碼:81756 <訂價$189> #Onlinestore限定預訂(免手續費)BX-09 爆旋戰力儀(再販)=BeybladeX 陀螺"
-      },
       "15499905958140": {
         "orderable": true,
         "title": "訂貨碼:81574 <訂價$50> #(免手續費)(行版)F賞 (Set6pcs)透明資料夾及戰鬥通行證裝飾貼紙 =BeybladeX 陀螺 x DMM 一番賞 Vol.2"
@@ -297,121 +277,121 @@
       }
     },
     "toysrus": {
-      "10103902": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-15 烈鯊鱗甲3陀螺套裝 (預計2027年1月發貨)"
-      },
-      "10026915": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) 爆旋陀螺X UX-04 對戰入門套裝U (預計2027年1月發貨)"
-      },
-      "10154231": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X UX-20 榮耀戰神LF (預計2027年1月發貨)"
-      },
-      "10143966": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-17 隨機陀螺 第10彈 - 盲盒 (單件裝) (預計2027年1月發貨)"
-      },
-      "10016234": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X BX-23 鳳凰飛翼9-60GF (預計2027年1月發貨)"
-      },
-      "10000306": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X BX-10 對戰盤 (預計2027年1月發貨)"
-      },
-      "10026912": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X UX-01 翔龍破壞劍 1-60A (預計2027年1月發貨)"
+      "10144021": {
+        "orderable": false,
+        "title": "pre order beyblade x ux 19 starter bulletgriffon expected july 2026"
       },
       "10149047": {
         "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X Booster CX-18 June Select Random Booster (預計2027年1月發貨)"
+        "title": "pre order beyblade x booster cx 18 june select random booster expected june 2026"
+      },
+      "10154231": {
+        "orderable": true,
+        "title": "pre order beyblade x bbx sta beybladex starter ux 20 grwa expected july 2026"
+      },
+      "10103902": {
+        "orderable": true,
+        "title": "pre order beyblade x set ux 15 aug deck set expected july 2026"
+      },
+      "10016234": {
+        "orderable": true,
+        "title": "pre order beyblade x bx 23 starter phoenix wing 9 60gf expected july 2026"
+      },
+      "10000306": {
+        "orderable": true,
+        "title": "pre order beyblade x bx 10 xtreme stadium expected sep 2026"
       },
       "10142789": {
         "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-11 衝擊龍神 9-60LR (預計2027年1月發貨)"
+        "title": "pre order beyblade x ux 11 starter impact drake 9 60lr expected july 2026"
       },
-      "10131623": {
+      "10026912": {
         "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X BX-34 鈷藍青龍2-60C (預計2027年1月發貨)"
+        "title": "pre order beybladex starter ux 01 dran buster 1 60a set expected july 2026"
       },
-      "10101946": {
+      "10143966": {
         "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-07 天馬爆擊 (預計2027年1月發貨)"
+        "title": "pre order beyblade x cx 17 random booster vol. 10 blind box 1 pc expected july 2026"
       },
-      "10138010": {
+      "10026915": {
         "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-13 巴哈姆特閃擊 BK1-50I (預計2027年1月發貨)"
-      },
-      "10116343": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-11 三陀螺甲板套裝 (預計2027年1月發貨)"
+        "title": "pre order beybladex set ux 04 all in one set drbu expected july 2026"
       },
       "10078296": {
         "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-02 入門套裝 巫師弧光 R4-55LO (預計2027年1月發貨)"
-      },
-      "10145610": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X BX-49 翔龍突擊4-50FF (預計2027年1月發貨)"
-      },
-      "10159697": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X BX-57 三陀螺對戰盒 (黑色版) (預計2027年1月發貨)"
-      },
-      "10138012": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-15 邪神狂暴 FE4-55Y (預計2027年1月發貨)"
-      },
-      "10078295": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X CX-01 翔龍勇者 S6-60V (預計2027年1月發貨)"
-      },
-      "10143674": {
-        "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-08 白銀戰狼 3-80FB (預計2027年1月發貨)"
-      },
-      "10144021": {
-        "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-19 入門組合 獵彈獅鷲 H (預計2027年1月發貨)"
-      },
-      "10122916": {
-        "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-18 隨機強化組Vol.8 - 盲盒 (單件裝) (預計2027年1月發貨)"
+        "title": "beyblade x cx 02 starter wizardarc r4 55lo"
       },
       "10154226": {
         "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X BX-50 隨機陀螺Vol.11 (預計2027年1月發貨)"
+        "title": "pre order beyblade x bbx bos beybladex booster bx 50 random booster heri expected july 2026"
+      },
+      "10116343": {
+        "orderable": true,
+        "title": "pre order beyblade x cx 11 emperor might deck set expected august 2026"
+      },
+      "10145610": {
+        "orderable": true,
+        "title": "beyblade x bx 49 dranstrike 4 50ff"
+      },
+      "10101946": {
+        "orderable": true,
+        "title": "pre order beyblade x cx 07 pegasusblast expected august 2026"
+      },
+      "10138010": {
+        "orderable": true,
+        "title": "pre order beyblade x cx 13 starter bahamutblitz bk1 50i expected july 2026"
+      },
+      "10131623": {
+        "orderable": true,
+        "title": "pre order beyblade x bx 34 starter cobalt dragoon 2 60c expected july 2026"
+      },
+      "10159697": {
+        "orderable": true,
+        "title": "pre order beyblade x bx 51 3 on 3 deck case black version expected august 2026"
+      },
+      "10138012": {
+        "orderable": true,
+        "title": "pre order beyblade x cx 15 booster ragna rage fe4 55y expected july 2026"
+      },
+      "10143674": {
+        "orderable": true,
+        "title": "pre order beyblade x ux 08 booster silver wolf 3 80fb expected july 2026"
+      },
+      "10078295": {
+        "orderable": true,
+        "title": "pre order candc only beyblade x cx 01 dran brave s6 60v expected jan 2027"
+      },
+      "10122916": {
+        "orderable": false,
+        "title": "pre order beyblade x ux 18 random booster vol. 8 blind box 1 pcs expected sep 2026"
       },
       "10078300": {
         "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X CX-05 隨機陀螺 第6彈 - 盲盒 (單件裝) (預計2027年1月發貨)"
+        "title": "pre order beyblade x cx 05 random booster vol. 6 blind box 1 pc expected sep 2026"
       },
       "10122917": {
         "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X UX-17 啟動套組 流星龍王 3-70J (預計2027年1月發貨)"
+        "title": "pre order beyblade x ux 17 starter meteor dragoon 3 70j expected august 2026"
       },
       "10033481": {
         "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺 X BX-31 隨機陀螺Vol.3 暴龍節拍 - 隨機發貨 (預計2027年1月發貨)"
+        "title": "beyblade bx 31 random booster volume 3 assorted"
       },
       "10149048": {
         "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X Accessory BX-51 Launcher (預計2027年1月發貨)"
+        "title": "pre order beyblade x accessory bx 51 launcher expected june 2026"
       },
       "10166261": {
         "orderable": false,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X CX-19 隨機陀螺 鱷魚戰紋 (預計2027年1月發貨)"
+        "title": "pre order beyblade x bbx bos cx 19 random booster tq5 50gn expected september 2026"
       },
       "10173908": {
         "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X CX-20 改造套裝C (預計2027年1月發貨)"
+        "title": "pre order beyblade x cx 20 customize set c expected november 2026"
       },
       "10173909": {
         "orderable": true,
-        "title": "(網店預購-只限門店自取) Beyblade爆旋陀螺X BX-54 凱旋超神0-70LP (預計2027年1月發貨)"
+        "title": "pre order beyblade x bx 54 siegsuperion 0 70lp expected november 2026%5D"
       }
     },
     "hobbyland": {
